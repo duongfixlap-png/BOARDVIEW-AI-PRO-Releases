@@ -1,6 +1,6 @@
 # BOARDVIEW AI PRO
 
-**v1.0.1 · Windows x64**
+**v1.0.2 · Windows x64**
 
 Không gian đọc Boardview và Schematic/PDF dành cho kỹ thuật sửa chữa laptop, mainboard PC, VGA và MacBook.
 
@@ -12,7 +12,7 @@ Website: **[sualaptopbacninh.com](https://sualaptopbacninh.com)**
 
 Mở **[Releases](https://github.com/duongfixlap-png/BOARDVIEW-AI-PRO-Releases/releases)** để tải ứng dụng và ghi chú phiên bản.
 
-Bản **1.0.1** sửa đường mở PDF trực tiếp từ Windows: mở riêng PDF không cần Boardview, kể cả khi trước đó ứng dụng ghi nhớ một board khác.
+Bản **1.0.2** sửa kiểm tra cập nhật GitHub và giữ bản sửa mở PDF trực tiếp từ Windows. Người dùng 1.0.0/1.0.1 cần tải thủ công bản mới một lần.
 
 | Gói | Cách sử dụng |
 | --- | --- |
