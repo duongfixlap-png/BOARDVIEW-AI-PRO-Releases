@@ -1,6 +1,6 @@
 # BOARDVIEW AI PRO
 
-**v1.1.1 · Windows x64**
+**v1.1.6 · Windows x64**
 
 Không gian đọc Boardview và Schematic/PDF dành cho kỹ thuật sửa chữa laptop, mainboard PC, VGA và MacBook.
 
@@ -12,7 +12,7 @@ Website: **[sualaptopbacninh.com](https://sualaptopbacninh.com)**
 
 Mở **[Releases](https://github.com/duongfixlap-png/BOARDVIEW-AI-PRO-Releases/releases)** để tải ứng dụng và ghi chú phiên bản.
 
-**[Tải v1.1.1](https://github.com/duongfixlap-png/BOARDVIEW-AI-PRO-Releases/releases/tag/v1.1.1)** để chọn chữ chính xác hơn khi xem vừa trang. Giữ **Ctrl**, kéo chuột trái qua mã linh kiện hoặc tên NET rồi thả chuột để sao chép ngay.
+**[Tải v1.1.6](https://github.com/duongfixlap-png/BOARDVIEW-AI-PRO-Releases/releases/tag/v1.1.6)** với khung đọc PDF rộng hơn, nền Boardview tự động, ba cỡ chữ giao diện và cây thư mục tìm theo mã main.
 
 Người dùng v1.0.0 và v1.0.1 cần tải thủ công một lần do lỗi kiểm tra cập nhật ở hai bản cũ.
 
@@ -35,9 +35,17 @@ Có thể mở nhiều thẻ Boardview và nhiều tài liệu, đổi giữa c�
 
 ## Tính năng chính
 
+### Thư viện và giao diện
+
+- Chọn một hoặc nhiều thư mục trên máy. Duyệt từng nhánh theo hãng, model, mã main hoặc phiên bản bo. Thư viện bỏ qua Thùng rác Windows.
+- Gõ `LAJ371P` để tìm cả `LA-J371P`. Thêm `Dell PDF` để lọc theo đường dẫn và loại tệp. Nhấn **Esc** trong ô tìm để trở về nhánh đang mở.
+- Mục **Mới mở gần đây** lưu tối đa 20 tệp đã chọn từ thư viện.
+- Trong **Cài đặt → Cỡ chữ giao diện**, chọn **Gọn**, **Tiêu chuẩn** hoặc **Lớn**. Ứng dụng lưu lựa chọn trên máy.
+
 ### Đọc Boardview
 
 - Chuyển mặt trên/mặt dưới, xoay và lật gương bản vẽ.
+- Chế độ **Nền tối tự động theo bo** giữ nền liền mạch khi đường viền bị thiếu hoặc chỉ bao một phần linh kiện.
 - Tìm chung **mã linh kiện hoặc tên NET**, có lịch sử tìm kiếm.
 - Chọn chân bằng pad, số chân hoặc tên NET đang hiển thị; có lựa chọn các chân gần con trỏ khi vùng BGA quá dày.
 - Phân biệt chân **GND**, chân không có NET và NET đang chọn bằng màu sắc.
@@ -47,6 +55,8 @@ Có thể mở nhiều thẻ Boardview và nhiều tài liệu, đổi giữa c�
 - Hỗ trợ các họ Boardview như GenCAD/CAD, BRD, ASC, XZZ PCB và những định dạng được liệt kê trong hộp mở file. Khả năng đọc phụ thuộc biến thể và dữ liệu thực của từng file.
 
 ### Đọc Schematic/PDF
+
+- PDF giữ thanh **Thư viện / Linh kiện** như Boardview và bỏ cột ảnh thu nhỏ của các trang. Nhập số trang hoặc dùng hai nút chuyển trang trên thanh công cụ. Mở bảng mục lục, dấu trang và ghi chú từ nút **…**.
 
 - Vẽ lại vùng đang xem ở mật độ pixel cao khi zoom, tránh kéo giãn bitmap cả trang đã bị giới hạn độ phân giải.
 - Giới hạn bộ nhớ ảnh xem trước và vùng nét cao; chỉ xử lý các trang quanh vùng đang đọc.
