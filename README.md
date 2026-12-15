@@ -1,6 +1,6 @@
 # BOARDVIEW AI PRO
 
-**v1.0.2 · Windows x64**
+**v1.1.1 · Windows x64**
 
 Không gian đọc Boardview và Schematic/PDF dành cho kỹ thuật sửa chữa laptop, mainboard PC, VGA và MacBook.
 
@@ -12,7 +12,9 @@ Website: **[sualaptopbacninh.com](https://sualaptopbacninh.com)**
 
 Mở **[Releases](https://github.com/duongfixlap-png/BOARDVIEW-AI-PRO-Releases/releases)** để tải ứng dụng và ghi chú phiên bản.
 
-Bản **1.0.2** sửa kiểm tra cập nhật GitHub và giữ bản sửa mở PDF trực tiếp từ Windows. Người dùng 1.0.0/1.0.1 cần tải thủ công bản mới một lần.
+**[Tải v1.1.1](https://github.com/duongfixlap-png/BOARDVIEW-AI-PRO-Releases/releases/tag/v1.1.1)** để chọn chữ chính xác hơn khi xem vừa trang. Giữ **Ctrl**, kéo chuột trái qua mã linh kiện hoặc tên NET rồi thả chuột để sao chép ngay.
+
+Người dùng v1.0.0 và v1.0.1 cần tải thủ công một lần do lỗi kiểm tra cập nhật ở hai bản cũ.
 
 | Gói | Cách sử dụng |
 | --- | --- |
@@ -50,6 +52,7 @@ Có thể mở nhiều thẻ Boardview và nhiều tài liệu, đổi giữa c�
 - Giới hạn bộ nhớ ảnh xem trước và vùng nét cao; chỉ xử lý các trang quanh vùng đang đọc.
 - Tìm chữ trong PDF bằng ô tìm riêng, có lịch sử và chuyển qua các kết quả.
 - Kích đúp từ, mã linh kiện hoặc NET để đưa vào ô tìm PDF và Boardview; định vị nếu có kết quả khớp chính xác trên board.
+- Giữ `Ctrl` và kéo chuột trái từ đầu hoặc cuối đoạn cần lấy. Khi thả chuột, ứng dụng sao chép phần đã chọn vào bộ nhớ tạm.
 - Giữ chuột trái kéo từ chữ để bôi chọn theo ký tự, dùng `Ctrl+C` để sao chép. Kéo từ vùng trống để di chuyển trang.
 - Tự ẩn chữ nền đã nhận diện, có thể bật xem lại; không sửa tệp PDF gốc.
 - Dấu trang, nhận dạng chữ cho trang dạng ảnh và mở Schematic KiCad/EAGLE trong các định dạng được hỗ trợ.
@@ -73,7 +76,8 @@ Máy dùng Codex cần cài Codex CLI chính thức, sau đó mở tab **Trợ l
 | --- | --- |
 | Lăn chuột | Thu/phóng quanh vị trí con trỏ trên Boardview/PDF. |
 | Giữ chuột trái trên board | Kéo bản vẽ; bấm ngắn để chọn linh kiện/chân. |
-| Giữ chuột trái trên chữ PDF | Bôi chọn văn bản, không tạo khung chữ nhật. |
+| `Ctrl` + kéo chuột trái trên chữ PDF | Tự sao chép đoạn đã chọn khi thả chuột. |
+| Kéo chuột trái trên chữ PDF | Bôi chọn văn bản. Nhấn `Ctrl+C` để sao chép. |
 | Giữ chuột trái ở vùng trống PDF | Kéo trang. |
 | Kích đúp chữ PDF | Tìm nhanh trên PDF và Boardview. |
 | Giữ nút giữa | Kéo; bấm nút giữa để vừa bản vẽ/trang. |
